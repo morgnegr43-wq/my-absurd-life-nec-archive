@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://morgnegr43-wq.github.io/my-absurd-life-nec-archive/sitemap.xml
